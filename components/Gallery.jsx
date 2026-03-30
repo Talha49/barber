@@ -18,11 +18,11 @@ export default function Gallery() {
           <div className="w-24 h-1 bg-amber-600 mx-auto mt-6 rounded-full"></div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-8 pt-4 px-4 -mx-4 md:mx-0 md:px-0 md:grid md:grid-cols-3 md:gap-8 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
           {images.map((img, idx) => (
             <div
               key={idx}
-              className="relative aspect-[4/5] overflow-hidden rounded-xl group cursor-pointer"
+              className="snap-center shrink-0 w-[80vw] sm:w-[60vw] md:w-auto relative aspect-[4/5] overflow-hidden rounded-xl group cursor-pointer shadow-2xl md:shadow-none"
             >
               <img
                 src={img.src}

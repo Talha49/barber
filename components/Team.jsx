@@ -27,10 +27,10 @@ export default function Team() {
           <div className="w-24 h-1 bg-amber-600 mx-auto mt-6 rounded-full"></div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-16 sm:px-12 md:px-24">
+        <div className="flex overflow-x-auto snap-x snap-mandatory gap-8 pb-12 pt-4 px-4 -mx-4 md:mx-0 md:grid md:grid-cols-2 md:gap-16 sm:px-12 md:px-24 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
           {teamMembers.map((member, index) => (
-            <div key={index} className="group flex flex-col items-center">
-              <div className="w-64 h-64 rounded-full overflow-hidden shadow-2xl shadow-zinc-200 border-4 border-white mb-8 group-hover:border-amber-500 transition-colors duration-500 relative">
+            <div key={index} className="snap-center shrink-0 w-[85vw] sm:w-[50vw] md:w-auto group flex flex-col items-center">
+              <div className="w-56 h-56 md:w-64 md:h-64 rounded-full overflow-hidden shadow-2xl shadow-zinc-200 border-4 border-white mb-8 group-hover:border-amber-500 transition-colors duration-500 relative">
                 <img
                   src={member.image}
                   alt={member.name}

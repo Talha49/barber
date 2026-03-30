@@ -48,11 +48,11 @@ export default function Services() {
           <div className="w-24 h-1 bg-amber-600 mx-auto mt-6 rounded-full"></div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:gap-x-16 gap-y-12 max-w-5xl mx-auto">
+        <div className="flex overflow-x-auto snap-x snap-mandatory md:grid md:grid-cols-2 lg:gap-x-16 gap-y-12 gap-x-6 pb-8 pt-4 px-4 -mx-4 md:mx-auto md:px-0 max-w-5xl [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
           {services.map((service, index) => (
             <div
               key={index}
-              className="group flex flex-col justify-between p-8 bg-white rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 border border-zinc-100 transition-all duration-300"
+              className="snap-center shrink-0 w-[85vw] sm:w-[60vw] md:w-auto group flex flex-col justify-between p-8 bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] md:shadow-sm hover:shadow-xl hover:-translate-y-1 border border-zinc-100 transition-all duration-300"
             >
               <div className="flex justify-between items-baseline mb-4 border-b border-zinc-100 pb-4 group-hover:border-amber-200 transition-colors">
                 <h3 className="text-2xl font-bold text-zinc-900 tracking-tight">
